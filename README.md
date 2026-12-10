@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&height=200&section=header&text=Je-Ong🐬&fontSize=90&animation=fadeIn&fontColor=FFFFFF" width=62%/>
 </div>
 
-## 👋 Hello, I'm Je-Ong
+## Hello, I'm Je-Ong
 
 **SwiftUI로 iOS 앱을 만드는 개발자**예요.
 혼자 만드는 개인 앱부터 동아리 운영 앱까지, 기획부터 모듈 구조·테스트까지 직접 챙겨요.
@@ -10,7 +10,7 @@
 
 ---
 
-## 📱 Projects
+## Projects
 
 **[갈피 Galpi](https://github.com/JEONG-J/Galpi)** — 저장만 하고 안 읽은 링크를 다시 꺼내 주는 링크 보관 앱
 <br>SwiftUI · SwiftData + CloudKit · FoundationModels 온디바이스 요약 · Share Extension · Tuist
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌱 Currently
+## Currently
 
 - 🚀 UMC 앱 iOS · macOS 개발에 참여하고 있어요
 - 📚 Swift 6 Strict Concurrency, SwiftUI 아키텍처를 깊이 있게 공부하고 있어요
@@ -73,7 +73,7 @@
 ---
 
 <details>
-<summary>📊 GitHub Stats</summary>
+<summary>GitHub Stats</summary>
 <br>
 <img src="https://github-readme-stats-one-fawn-15.vercel.app/api?username=JEONG-J&show_icons=true&theme=dracula&hide_border=true&count_private=true" width="100%"/>
 </details>
