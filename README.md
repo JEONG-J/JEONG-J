@@ -32,32 +32,34 @@
 
 ---
 
-## 🤝 Team & Awards
+## Experience
 
-- 🧑‍💻 **[UMC 앱 (umc-product-iOS)](https://github.com/UMC-PRODUCT/umc-product-iOS)** — UMC 동아리 운영 iOS 앱 · [App Store](https://apps.apple.com/kr/app/umc/id6759412446)
-  <br>SwiftUI · Clean Architecture · 모듈화
-- 🖥 **[UMC Desk (umc-product-macOS)](https://github.com/UMC-PRODUCT/umc-product-macOS)** — UMC 활동·운영 업무를 위한 SwiftUI macOS 앱
-- 🥈 **[뚜벅 (ttubeog)](https://github.com/AR-TTUBEOG/Front-iOS)** — UMC 5기 데모데이 2등
-- 🏅 **[Book Spud](https://github.com/24-2-CapstoneDesign/Front_iOS)** — 24-1 캡스톤 디자인 인기상
-  <br>SwiftUI · OCR 구절 저장 · ISBN 스캔
-- 🍎 **[Konglish](https://github.com/DeveloperAcademy-POSTECH/2025-C4-A5-Konglish)** — Apple Developer Academy @ POSTECH 팀 챌린지
+<p>
+<a href="https://github.com/UMC-PRODUCT/umc-product-iOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/exp-umc-ios-dark.svg"><img src="assets/exp-umc-ios-light.svg" width="360" alt="iOS · App Store 출시 — UMC 앱: UMC 동아리 운영 앱"></picture></a>
+<a href="https://github.com/UMC-PRODUCT/umc-product-macOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/exp-umc-desk-dark.svg"><img src="assets/exp-umc-desk-light.svg" width="360" alt="macOS — UMC Desk: 활동·운영 업무용 앱"></picture></a>
+<a href="https://github.com/AR-TTUBEOG/Front-iOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/exp-ttubeog-dark.svg"><img src="assets/exp-ttubeog-light.svg" width="360" alt="UMC 5기 데모데이 2등 — 뚜벅: 팀 프로젝트"></picture></a>
+<a href="https://github.com/24-2-CapstoneDesign/Front_iOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/exp-bookspud-dark.svg"><img src="assets/exp-bookspud-light.svg" width="360" alt="캡스톤 디자인 인기상 — Book Spud: OCR 구절 저장 · ISBN 스캔"></picture></a>
+<a href="https://github.com/DeveloperAcademy-POSTECH/2025-C4-A5-Konglish"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/exp-konglish-dark.svg"><img src="assets/exp-konglish-light.svg" width="360" alt="Apple Developer Academy — Konglish: 팀 챌린지"></picture></a>
+</p>
+
+<sub><a href="https://apps.apple.com/kr/app/umc/id6759412446">UMC 앱 App Store 페이지</a></sub>
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
-<div>
-    <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=Swift&logoColor=white" />
-    <img src="https://img.shields.io/badge/SwiftUI-0085CA?style=flat-square&logo=Swift&logoColor=white" />
-    <img src="https://img.shields.io/badge/UIKit-2396F3?style=flat-square&logo=Swift&logoColor=white" />
-    <img src="https://img.shields.io/badge/SwiftData-007AFF?style=flat-square&logo=Swift&logoColor=white" />
-    <img src="https://img.shields.io/badge/Combine-FF2D55?style=flat-square&logo=Swift&logoColor=white" />
-    <img src="https://img.shields.io/badge/MapKit-34C759?style=flat-square&logo=Apple&logoColor=white" />
-    <img src="https://img.shields.io/badge/Tuist-5C2EBE?style=flat-square&logo=Swift&logoColor=white" />
-    <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=Xcode&logoColor=white" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white" />
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=Figma&logoColor=white" />
-</div>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-swift-dark.svg"><img src="assets/chip-swift-light.svg" width="78" alt="Swift"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-swiftui-dark.svg"><img src="assets/chip-swiftui-light.svg" width="98" alt="SwiftUI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-uikit-dark.svg"><img src="assets/chip-uikit-light.svg" width="81" alt="UIKit"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-swiftdata-dark.svg"><img src="assets/chip-swiftdata-light.svg" width="113" alt="SwiftData"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-combine-dark.svg"><img src="assets/chip-combine-light.svg" width="94" alt="Combine"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-mapkit-dark.svg"><img src="assets/chip-mapkit-light.svg" width="88" alt="MapKit"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-tuist-dark.svg"><img src="assets/chip-tuist-light.svg" width="78" alt="Tuist"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-xcode-dark.svg"><img src="assets/chip-xcode-light.svg" width="78" alt="Xcode"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-git-dark.svg"><img src="assets/chip-git-light.svg" width="61" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-figma-dark.svg"><img src="assets/chip-figma-light.svg" width="78" alt="Figma"></picture>
+</p>
 
 그 밖에 C · Java (학부 과제)
 
