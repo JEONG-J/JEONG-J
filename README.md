@@ -27,6 +27,9 @@
 **[Repository_Template](https://github.com/JEONG-J/Repository_Template)** — 새 iOS 앱을 시작할 때 쓰는 저장소 템플릿
 <br>Tuist · Makefile · 아키텍처·컨벤션·Git 워크플로우 문서
 
+**Hospital-IoT** (완료) — ESP32-C6 기반 환자 RTLS(실시간 위치 추적) 시스템
+<br>ESP32-C6 · BLE · Vapor
+
 ---
 
 ## 🤝 Team & Awards
@@ -63,7 +66,6 @@
 ## 🌱 Currently
 
 - 🚀 UMC 앱 iOS · macOS 개발에 참여하고 있어요
-- 🏥 **Hospital-IoT** — ESP32-C6 + Vapor 기반 환자 RTLS 시스템 개발
 - 📚 Swift 6 Strict Concurrency, SwiftUI 아키텍처를 깊이 있게 공부하고 있어요
 
 ---
